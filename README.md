@@ -1,6 +1,6 @@
-# JCSDRepo Org Defaults
+# JCSDFoundry Org Defaults
 
-Default GitHub community health files for repositories in `JCSDRepo`.
+Default GitHub community health files for repositories in `JCSDFoundry` (formerly `JCSDRepo`).
 
 This repository provides:
 
@@ -8,7 +8,7 @@ This repository provides:
 - a default pull request template
 - tracker reference docs for labels and Project setup
 
-These files are used by `JCSDRepo` repositories that do not define their own issue templates or pull request template.
+These files are used by `JCSDFoundry` repositories that do not define their own issue templates or pull request template.
 
 Relevant docs:
 
